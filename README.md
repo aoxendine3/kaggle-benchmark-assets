@@ -78,3 +78,7 @@ Raw evaluation outputs with full LLM response strings, step-by-step latency entr
 ---
 
 *Empirical LLM benchmark artifact maintained by XORAS Systems Lead 9 Council.*
+
+## Licensing
+
+Charts, images, data and write-ups: [Creative Commons Attribution 4.0](LICENSE) (CC BY 4.0). Reuse them freely with credit to Anthony Oxendine. Scripts: [MIT](LICENSE-CODE).
